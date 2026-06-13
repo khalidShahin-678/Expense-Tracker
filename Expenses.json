@@ -1,0 +1,33 @@
+{
+    "Expenses": [
+        {
+            "ID": 1,
+            "description": "buy a chips",
+            "cost": 44,
+            "createdAt": "2026-06-13",
+            "lastUpdatedAt": "2026-06-13 12:56"
+        },
+        {
+            "ID": 2,
+            "description": "coffe",
+            "cost": 90.77,
+            "createdAt": "2026-06-13",
+            "lastUpdatedAt": "2026-06-13 12:53"
+        },
+        {
+            "ID": 3,
+            "description": "potato",
+            "cost": 65,
+            "createdAt": "2026-06-13",
+            "lastUpdatedAt": ""
+        },
+        {
+            "ID": 4,
+            "description": "cup of coffe",
+            "cost": 35,
+            "createdAt": "2026-06-13",
+            "lastUpdatedAt": ""
+        }
+    ],
+    "nextIndex": 5
+}
