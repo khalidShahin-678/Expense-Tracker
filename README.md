@@ -103,7 +103,8 @@ Expense-Tracker/
 │  ├──Expense.php
 │  ├──ExpenseManager.php
 │  ├──StorageFile.php
-│
+│  ├──helpers.php
+│  ├──command.php
 └─README.md
 ```
 
@@ -113,4 +114,6 @@ Expense-Tracker/
 * Add expense categories 
 * Add export CSV file
 * Add search functionality
-* refactor it to be an API which can use in another APP 
+* refactor it to be an API which can use in another APP
+
+inspiration from :https://roadmap.sh/projects/expense-tracker
